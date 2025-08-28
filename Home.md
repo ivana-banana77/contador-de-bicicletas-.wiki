@@ -1,6 +1,0 @@
-Problema o necesidad. 
-
-
-
-El problema central que motiva este proyecto es la falta de educación y cultura vial adecuada entre los usuarios vulnerables, como los ciclistas y peatones, en Medellín, lo que genera altos índices de accidentalidad y riesgos para la seguridad vial[1](https://www.udea.edu.co/wps/portal/udea/web/inicio/udea-noticias/udea-noticia/!ut/p/z0/fYyxDoJAEER_xYbS7Ip4akksTIyFhTFwjdlwF1yFW-AO4ucLWhgbm8m8ycyAhgy0o4FLCiyOqpFzra6b7S5epAkeUSUKU3VKVut4vzxfEA6g_xfGB763rU5BF-KCfQbIGukCVb2xFCH5X7pJbT9-0pmTwAWTj_C9dmxkan1jLwVbQyZCdt6WfccjzGsZuJocNA-dvwBb8aDu/). Además, la ciudad enfrenta problemas de congestión, contaminación y deterioro de la calidad de vida debido a la movilidad ineficiente y a la falta de promoción efectiva de medios de transporte sostenibles como la bicicleta
-En el contexto escolar, existe la necesidad de fomentar hábitos de movilidad segura y sostenible entre los estudiantes, quienes son un grupo clave para impulsar cambios culturales y ambientales a largo plazo. Sin embargo, no hay herramientas tecnológicas accesibles que permitan medir y promover el uso de la bicicleta en las instituciones educativas de Medellín, especialmente en la comuna 5, d
