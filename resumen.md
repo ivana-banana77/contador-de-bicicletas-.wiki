@@ -1,0 +1,5 @@
+El proyecto consiste en desarrollar un sistema contador de bicicletas para la Institución Educativa República de Uruguay, ubicada en la comuna 5 de Medellín, dirigido a estudiantes de secundaria. Su objetivo principal es fomentar la movilidad sostenible y mejorar la salud y el bienestar de los jóvenes, alineándose con los Objetivos de Desarrollo Sostenible (ODS) 3 y 11.
+
+El sistema combinará hardware de bajo costo (sensores) con un software interactivo que permitirá contar y registrar el paso de bicicletas en la institución, además de ofrecer estadísticas, gamificación y cálculo de beneficios ambientales y saludables. Se busca involucrar activamente a los estudiantes en el uso y seguimiento del sistema, promoviendo hábitos saludables y conciencia ambiental.
+
+El proyecto se desarrollará en un plazo de cinco meses, siguiendo una metodología ágil que incluye fases de planificación, análisis, diseño, desarrollo, pruebas y socialización. Este enfoque permitirá ajustar el sistema según las necesidades reales de la comunidad educativa y garantizar su funcionalidad y aceptación.
